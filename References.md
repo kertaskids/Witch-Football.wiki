@@ -1,0 +1,1 @@
+Text Animation (Not TMP): https://github.com/badawe/Text-Juicer
