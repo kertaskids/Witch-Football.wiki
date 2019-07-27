@@ -17,3 +17,7 @@ UI
 * https://assetstore.unity.com/packages/vfx/particles/environment/rain-maker-2d-and-3d-rain-particle-system-for-unity-34938
 * https://assetstore.unity.com/packages/vfx/particles/spells/magic-aura-skill-vfx-132128
 * https://assetstore.unity.com/packages/vfx/particles/cartoon-fx-free-109565
+
+SPRITE
+* https://www.youtube.com/watch?v=9uD4uoB0KSc
+* https://github.com/aseprite/aseprite/blob/master/INSTALL.md
